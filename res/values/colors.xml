@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="my_green">#3EA055</color> <!-- اللون الأخضر للصناديق -->
+    <color name="light_gray">#F5F7F6</color> <!-- لون خلفية الشاشة -->
+    <color name="text_gray">#808281</color> <!-- لون النصوص الفرعية والموقع -->
+    <color name="btn_gray_bg">#F2F2F2</color>
+    <color name="nav_bar_color">#EBEDEC</color>
+</resources>

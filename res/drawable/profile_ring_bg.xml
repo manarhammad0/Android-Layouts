@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval"> <!-- شكل بيضاوي/دائري -->
+
+    <!-- نجعل القلب شفافاً أو أبيض ليكون هو الفراغ -->
+    <solid android:color="@color/btn_gray_bg" />
+
+    <!-- الخط الأخضر الخارجي -->
+    <stroke
+        android:width="2dp"
+        android:color="@color/my_green" />
+</shape>

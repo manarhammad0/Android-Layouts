@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- اللون الرمادي الفاتح الذي اخترناه -->
+    <solid android:color="@color/btn_gray_bg" />
+
+    <!-- درجة انحناء الزوايا (لتكون مربعاً منحني الحواف وليس دائرة) -->
+    <corners android:radius="10dp" />
+
+    <!-- حدود بسيطة جداً إذا أردت مطابقة أدق -->
+    <stroke android:width="1dp" android:color="#B7B9B8" />
+</shape>

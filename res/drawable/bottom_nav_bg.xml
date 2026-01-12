@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- اللون الذي اخترناه -->
+    <solid android:color="@color/nav_bar_color" />
+
+    <!-- انحناء الزوايا من الأربع جهات -->
+    <corners android:radius="25dp" />
+
+    <!-- إضافة إطار خفيف جداً (اختياري) لزيادة التحديد -->
+    />
+</shape>
